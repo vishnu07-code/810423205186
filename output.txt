@@ -1,0 +1,62 @@
+===== TOP PRIORITY NOTIFICATIONS =====
+
+1. ID        : 29398157-8454-4a28-97ee-1502d0f6438f
+   Type      : Placement
+   Message   : Booking Holdings Inc. hiring
+   Timestamp : 2026-06-23 23:02:53
+   Score     : 3001782235973
+------------------------------------------------------------
+2. ID        : ccd84577-5620-4d00-83b8-dbd4b7d31810
+   Type      : Placement
+   Message   : Marvell Technology Inc. hiring
+   Timestamp : 2026-06-23 17:01:48
+   Score     : 3001782214308
+------------------------------------------------------------
+3. ID        : 9bbde450-87ff-4469-b212-f8299730528e
+   Type      : Placement
+   Message   : Eli Lilly and Company hiring
+   Timestamp : 2026-06-23 10:32:27
+   Score     : 3001782190947
+------------------------------------------------------------
+4. ID        : 3d79aac2-bcb4-484f-b320-282001a48b1e
+   Type      : Result
+   Message   : end-sem
+   Timestamp : 2026-06-24 03:33:06
+   Score     : 2001782252186
+------------------------------------------------------------
+5. ID        : e54518c5-5056-4d97-a9f9-f8c55dc02fd2
+   Type      : Result
+   Message   : end-sem
+   Timestamp : 2026-06-23 23:00:43
+   Score     : 2001782235843
+------------------------------------------------------------
+6. ID        : dd4755f5-be98-44a4-9bd0-c393ac90bf8c
+   Type      : Result
+   Message   : external
+   Timestamp : 2026-06-23 19:59:38
+   Score     : 2001782224978
+------------------------------------------------------------
+7. ID        : cd908fc0-54ea-48ab-881b-a48db57fe8a3
+   Type      : Result
+   Message   : end-sem
+   Timestamp : 2026-06-23 15:32:40
+   Score     : 2001782208960
+------------------------------------------------------------
+8. ID        : c49bc9eb-1610-457b-9570-5e9f226e9a9d
+   Type      : Result
+   Message   : project-review
+   Timestamp : 2026-06-23 11:32:14
+   Score     : 2001782194534
+------------------------------------------------------------
+9. ID        : e1c214ce-ac45-4f23-a0a0-2d655d2841b8
+   Type      : Result
+   Message   : internal
+   Timestamp : 2026-06-23 11:31:35
+   Score     : 2001782194495
+------------------------------------------------------------
+10. ID        : db95afbd-b833-40c3-adce-5c7f802a7995
+   Type      : Result
+   Message   : external
+   Timestamp : 2026-06-23 11:30:17
+   Score     : 2001782194417
+------------------------------------------------------------
