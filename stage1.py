@@ -2,9 +2,7 @@ import requests
 from datetime import datetime
 import heapq
 
-# =========================
-# CONFIG
-# =========================
+
 AUTH_URL = "http://4.224.186.213/evaluation-service/auth"
 NOTIFICATIONS_URL = "http://4.224.186.213/evaluation-service/notifications"
 TOP_N = 10
@@ -24,9 +22,7 @@ TYPE_WEIGHT = {
     "event": 1
 }
 
-# =========================
-# HELPERS
-# =========================
+
 def parse_datetime(date_str):
     """
     Converts '2026-06-23 09:46:51' into datetime object
@@ -53,14 +49,12 @@ def calculate_priority(notification):
     weight = get_type_weight(ntype)
     recency = get_recency_score(timestamp)
 
-    # type importance + recency
+    
     score = weight * 10**12 + recency
     return score
 
 
-# =========================
-# AUTH + API
-# =========================
+
 def get_access_token():
     return "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJ0aGlydXZpc2hudTU1QGdtYWlsLmNvbSIsImV4cCI6MTc4MjI4MTg4MCwiaWF0IjoxNzgyMjgwOTgwLCJpc3MiOiJBZmZvcmQgTWVkaWNhbCBUZWNobm9sb2dpZXMgUHJpdmF0ZSBMaW1pdGVkIiwianRpIjoiOGNjOWM4MzQtMjE1YS00MWI4LTk1ZjEtNGZhMWQ1Y2FkZmU0IiwibG9jYWxlIjoiZW4tSU4iLCJuYW1lIjoidmlzaG51Iiwic3ViIjoiZjY1MzMyNDQtNzhjNC00MmY4LWE2OWUtYmQ0YWVhYTNiZDRjIn0sImVtYWlsIjoidGhpcnV2aXNobnU1NUBnbWFpbC5jb20iLCJuYW1lIjoidmlzaG51Iiwicm9sbE5vIjoiODEwNDIzMjA1MTg2IiwiYWNjZXNzQ29kZSI6IlFXSnVGZiIsImNsaWVudElEIjoiZjY1MzMyNDQtNzhjNC00MmY4LWE2OWUtYmQ0YWVhYTNiZDRjIiwiY2xpZW50U2VjcmV0IjoicWZSdkdDUmRGcEFXdE1ZQSJ9.vpKhtCcv-opCAbzcMR1wTvNh0H0TBNAPXtpDv91W_LE"
 def fetch_notifications(token):
@@ -78,9 +72,7 @@ def fetch_notifications(token):
     return []
 
 
-# =========================
-# TOP N LOGIC
-# =========================
+
 def get_top_notifications(notifications, top_n=10):
     heap = []
 
